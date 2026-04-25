@@ -1,46 +1,28 @@
-# Express-React Assignment
-## DEADLINE: 21st April EOD
+#  Wall of Shame
 
----
+A single-page, anonymous "shame wall" where developers can post snippets of code they are embarrassed by or that went horribly wrong.
 
-## Option 1: The Movie Puzzler
-**The Concept:** A mini-game where users are presented with extremely literal (and often cynical) descriptions of movies and must guess the correct title.
-> *Example:* "A billionaire beats up the mentally ill while wearing a rubber suit" → **The Dark Knight**
+##  Features
+- **Global Wall**: page where users can share their worst code snippets.
+- **Anonymous comments**: Reply to snippets with comments without needing an account.
+- **Identity & Ownership**: Uses a browser-based `shame_uuid` to allow users to delete only their own posts and comments.
+- **Profile History**: A dedicated page to view and manage your history of posted snippets and roasts.
 
-### Required Features
-* **Puzzle Fetching:** * API to fetch a random puzzle.
-    * Ability to filter and fetch puzzles based on difficulty levels (e.g., Easy, Medium, Hard).
-* **User System:** * Full user authentication (Signup/Login).
-    * Persistence: Track which puzzles a user has already solved to show their progress.
-* **Frontend Logic:** * A **Hint Button** that remains disabled/hidden until a user has made a certain number of failed attempts.
+## Tech Stack
+- **Frontend**: React.js
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB (Mongoose)
+##Images
+![screenshot-1](./screenshots/s1.png)
+![screenshot-2](./screenshots/s2.png)
+![screenshot-3](./screenshots/s3.png)
+## Setup
 
-### Brownie Points
-* **Leaderboard/Analytics:** A page displaying user rankings based on the total number of puzzles solved.
+###  Backend
+1. `npm install`
+2. Create a `.env` file with `db_url=YOUR_MONGODB_URI`
+3. `node backend/index.js`
 
----
-
-## Option 2: The "Wall of Shame"
-**The Concept:** A single-page, anonymous "shame wall" where developers can post snippets of code they are embarrassed by or that went horribly wrong.
-
-### Required Features
-* **Global Wall:** A shared space where all users see the same snippets in real-time or upon page refresh.
-* **Community Interaction:** Users can click on a specific snippet to view/leave remarks or comments.
-* **Anonymity & Ownership:** * No formal account system is required (keep it anonymous).
-    * **Logic:** Only the person who posted a specific comment should be able to delete it.
-* **Frontend UI:** * A "single large screen" layout where code snippets appear as distinct, interactable components (like cards or sticky notes).
-
-### Brownie Points
-* **Profile History:** A local profile screen where a user can view a history of all snippets and comments they have posted from their browser.
-
----
-
-## Tech Stack Requirements
-* **Frontend:** React.js
-* **Backend:** Express.js
-* **Database:** Your choice (MongoDB, PostgreSQL, or even a local JSON file for persistence).
-
-## Submission Guidelines
-1.  Initialize a Git repository.
-2.  Ensure your code is well-commented and the folder structure is clean (e.g., `/client` and `/server`).
-3.  Include a brief `README` on how to install dependencies and run the project locally.
-4. Make a pull request to this repository.
+### 2. Frontend
+1. `npm install`
+2. `npm run dev`
