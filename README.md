@@ -1,46 +1,99 @@
-# Express-React Assignment
-## DEADLINE: 21st April EOD
+# Wall of Shame 
+This is a simple platform where developers can post code snippets they are not proud of, along with a short confession. Other users can view these snippets and leave comments.
+
+The app is anonymous and does not require any login.
 
 ---
 
-## Option 1: The Movie Puzzler
-**The Concept:** A mini-game where users are presented with extremely literal (and often cynical) descriptions of movies and must guess the correct title.
-> *Example:* "A billionaire beats up the mentally ill while wearing a rubber suit" → **The Dark Knight**
+## What it does
 
-### Required Features
-* **Puzzle Fetching:** * API to fetch a random puzzle.
-    * Ability to filter and fetch puzzles based on difficulty levels (e.g., Easy, Medium, Hard).
-* **User System:** * Full user authentication (Signup/Login).
-    * Persistence: Track which puzzles a user has already solved to show their progress.
-* **Frontend Logic:** * A **Hint Button** that remains disabled/hidden until a user has made a certain number of failed attempts.
-
-### Brownie Points
-* **Leaderboard/Analytics:** A page displaying user rankings based on the total number of puzzles solved.
+- Post a snippet of bad code along with a confession
+- Anyone can view all snippets on the wall
+- Click on a snippet to read or leave comments
+- Only the person who posted can delete their own snippet/comment
+- A profile page that shows everything you've posted from your browser
 
 ---
 
-## Option 2: The "Wall of Shame"
-**The Concept:** A single-page, anonymous "shame wall" where developers can post snippets of code they are embarrassed by or that went horribly wrong.
+## How identity works (no login required)
 
-### Required Features
-* **Global Wall:** A shared space where all users see the same snippets in real-time or upon page refresh.
-* **Community Interaction:** Users can click on a specific snippet to view/leave remarks or comments.
-* **Anonymity & Ownership:** * No formal account system is required (keep it anonymous).
-    * **Logic:** Only the person who posted a specific comment should be able to delete it.
-* **Frontend UI:** * A "single large screen" layout where code snippets appear as distinct, interactable components (like cards or sticky notes).
+When you open the app, your browser gets assigned a random ID and saved in `localStorage`.  
+That ID is sent along whenever you post something — so the app knows it's you without needing a username or password.  
 
-### Brownie Points
-* **Profile History:** A local profile screen where a user can view a history of all snippets and comments they have posted from their browser.
 
 ---
 
-## Tech Stack Requirements
-* **Frontend:** React.js
-* **Backend:** Express.js
-* **Database:** Your choice (MongoDB, PostgreSQL, or even a local JSON file for persistence).
+## Running it locally
 
-## Submission Guidelines
-1.  Initialize a Git repository.
-2.  Ensure your code is well-commented and the folder structure is clean (e.g., `/client` and `/server`).
-3.  Include a brief `README` on how to install dependencies and run the project locally.
-4. Make a pull request to this repository.
+You'll need [Node.js](https://nodejs.org/) installed.
+
+**1. Clone the repo**
+```bash
+git clone <repo-url>
+cd Wall_Of_Shame-Stun
+```
+
+**2. Start the backend**
+```bash
+cd server
+npm install
+node index.js
+```
+Server will start at `http://localhost:5000`
+
+**3. Start the frontend** (open a new terminal)
+```bash
+cd Wall_Of_Shame-Stun/client/wall_of_shame 
+npm install
+npm run dev
+```
+Frontend will be at `http://localhost:5173`
+
+**4. Open your browser and go to `http://localhost:5173`**
+
+---
+
+## Tech used
+
+- **Frontend** — React, Vite
+- **Backend** — Node.js, Express
+- **Database** — a local `db.json` file
+- **Styling** — plain CSS
+
+---
+
+## Screenshots
+
+**The Wall — posting and viewing snippets (your own browser)**  
+Each card shows the confession, the bad code, and a "View Comments" button.  
+The "Delete Snippet" button only appears on snippets posted from your browser.
+
+![Wall page - own view](./screenshots/WallpageUser1.png)
+
+---
+
+**Same wall opened in a different browser**  
+No delete buttons visible — ownership is tied to the browser that posted it.
+
+![Wall page - other user view](./screenshots/WallpageUser2.png)
+
+---
+
+**Comments expanded**  
+Clicking "View Comments" reveals existing comments and lets anyone add one.
+
+![Comments section expanded](./screenshots/WallpageUser2.png)
+
+---
+
+**Profile page — your browser's history**  
+Shows all snippets and comments you've posted, stored locally in your browser.
+
+![Profile page - User 1](./screenshots/ProfilePage1.png)
+
+---
+
+**Profile page — different browser, different history**  
+A completely separate identity with its own set of posts and comments.
+
+![Profile page - User 2](./screenshots/ProfilePage2.png)
