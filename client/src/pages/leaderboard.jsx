@@ -19,17 +19,37 @@ function Leaderboard() {
     }, []);
 
     return (
-        <div>
-            <h1>Leaderboard Page</h1>
-            <ol>
-                {users.map((user) => (
-                    <li key={user.id}>
-                        {user.username} - Score: {user.score}
-                    </li>
-                ))}
-            </ol>
+        <div className="page-container">
+            <div className="card">
+                <h1>Leaderboard</h1>
+                <table className="leaderboard-table">
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Username</th>
+                            <th>Total Score</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {users.map((user, index) => (
+                            <tr key={user.id}>
+                                <td>
+                                    <span className="rank">{index + 1}</span>
+                                </td>
+                                <td>
+                                    <span className="username">{user.username}</span>
+                                </td>
+                                <td>
+                                    <span className="score">{user.score}</span>
+                                </td>
+                            </tr>
+                        ))}
+                    </tbody>
+                </table>
+            </div>
         </div>
     );
 }
 
 export default Leaderboard;
+                                    

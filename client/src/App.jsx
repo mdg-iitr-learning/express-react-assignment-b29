@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import './App.css';
 
 import Game from './pages/game.jsx';
 import Login from './pages/login.jsx';  

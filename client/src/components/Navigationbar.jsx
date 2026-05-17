@@ -1,4 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom';
+import './Navigationbar.css';
 
 function Navigationbar() {
     const navigate = useNavigate();

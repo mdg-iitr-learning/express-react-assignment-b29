@@ -65,37 +65,55 @@ function Game() {
   if (!puzzle) return <div>Loading...</div>;
 
   return (
-    <div>
-      <h1>Movie Puzzler</h1>
+    <div className="page-container">
+      <div className="card">
+        <h1>🎬 Movie Puzzler</h1>
 
-      <select value={difficulty} onChange={(e) => setDifficulty(e.target.value)}>
-        <option value="">All Difficulties</option>
-        <option value="easy">Easy</option>
-        <option value="medium">Medium</option>
-        <option value="hard">Hard</option>
-      </select>
+        <div className="filter-row">
+          <select value={difficulty} onChange={(e) => setDifficulty(e.target.value)}>
+            <option value="">All Difficulties</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
 
-      <button onClick={fetchPuzzle}>Get New Puzzle</button>
+          <button className="secondary-btn" onClick={fetchPuzzle}>
+            Load Puzzle
+          </button>
+        </div>
 
-      <h3>{puzzle.description}</h3>
-      <input
-        type="text"
-        value={answer}
-        onChange={(e) => setAnswer(e.target.value)}
-        placeholder="Your answer" 
-       />        
+        <div className="game-info">{puzzle.description}</div>
 
-        <button onClick={handleAnswerSubmit}>Submit Answer</button>  
-        <p>Attempts: {attempts}</p>
+        <input
+          type="text"
+          value={answer}
+          onChange={(e) => setAnswer(e.target.value)}
+          placeholder="Guess the movie..."
+        />
 
-        {hintAvailable && (
-          <button onClick={fetchHint}>Get Hint</button>
-        )}
-        {hint && <p>Hint: {hint}</p>}
+        <button className="primary-btn" onClick={handleAnswerSubmit}>
+          Submit Answer
+        </button>
 
-        <button onClick={fetchPuzzle}>Next Puzzle</button>
+        <p className="info-text">Attempts: {attempts}</p>
+
+        <div className="button-row">
+          {hintAvailable && (
+            <button className="hint-btn" onClick={fetchHint}>
+              Get Hint
+            </button>
+          )}
+
+          <button className="next-btn" onClick={fetchPuzzle}>
+            Next Puzzle
+          </button>
+        </div>
+
+        {hint && <p className="info-text">Hint: {hint}</p>}
+      </div>
     </div>
   );
+
 }
 
 export default Game;
