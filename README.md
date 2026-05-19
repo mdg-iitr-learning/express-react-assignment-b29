@@ -11,40 +11,40 @@ Users can sign up, log in, enjoy the game and can even track their progress and 
 - login using local storage
 - Logout functionality
 
-  ### Gameplay
-  - Random movie puzzle generation
-  - Answer validation
-  - Difficulty filter
-  - Hint unlocks after 3 unsuccesful attempts
-  - Load next puzzle function available
+### Gameplay
+- Random movie puzzle generation
+- Answer validation
+- Difficulty filter
+- Hint unlocks after 3 unsuccesful attempts
+- Load next puzzle function available
 
-  ### User Progress
-  - Profile dashboard
-  - Score tracking
-  - SOlved puzzles history available
+### User Progress
+- Profile dashboard
+- Score tracking
+- SOlved puzzles history available
  
-  ### Database
-  - MongoDB Atlas
-  - Puzzle data stored in database
-  - User data stored securely
+### Database
+- MongoDB Atlas
+- Puzzle data stored in database
+- User data stored securely
  
-  ## Tech Stack
+## Tech Stack
 
-  ### Frontend
-  - React
-  - React Router
-  - Axios
-  - CSS
+ ### Frontend
+ - React
+ - React Router
+ - Axios
+ - CSS
 
-  ### Backend
-  - Express.js
-  - Node.js
-  - MongoDB
-  - JWT
-  - bcrypt
-  - dotenv
-  - cors
-  - Mongoose
+ ### Backend
+ - Express.js
+ - Node.js
+ - MongoDB
+ - JWT
+ - bcrypt
+ - dotenv
+ - cors
+ - Mongoose
  
 ## Why these dependencies were used
 
