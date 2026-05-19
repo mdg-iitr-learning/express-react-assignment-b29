@@ -1,46 +1,127 @@
-# Express-React Assignment
-## DEADLINE: 21st April EOD
+# Movie Puzzler
+A full-stack movie guessing game built with React, Node.js , Express and MongoDB
 
----
+Users can sign up, log in, enjoy the game and can even track their progress and compete with others
 
-## Option 1: The Movie Puzzler
-**The Concept:** A mini-game where users are presented with extremely literal (and often cynical) descriptions of movies and must guess the correct title.
-> *Example:* "A billionaire beats up the mentally ill while wearing a rubber suit" → **The Dark Knight**
+## Features
 
-### Required Features
-* **Puzzle Fetching:** * API to fetch a random puzzle.
-    * Ability to filter and fetch puzzles based on difficulty levels (e.g., Easy, Medium, Hard).
-* **User System:** * Full user authentication (Signup/Login).
-    * Persistence: Track which puzzles a user has already solved to show their progress.
-* **Frontend Logic:** * A **Hint Button** that remains disabled/hidden until a user has made a certain number of failed attempts.
+### Authentication
+- User signup with secure password hashing
+- User login with JWT authentication
+- login using local storage
+- Logout functionality
 
-### Brownie Points
-* **Leaderboard/Analytics:** A page displaying user rankings based on the total number of puzzles solved.
+### Gameplay
+- Random movie puzzle generation
+- Answer validation
+- Difficulty filter
+- Hint unlocks after 3 unsuccesful attempts
+- Load next puzzle function available
 
----
+### User Progress
+- Profile dashboard
+- Score tracking
+- SOlved puzzles history available
+ 
+### Database
+- MongoDB Atlas
+- Puzzle data stored in database
+- User data stored securely
+ 
+## Tech Stack
 
-## Option 2: The "Wall of Shame"
-**The Concept:** A single-page, anonymous "shame wall" where developers can post snippets of code they are embarrassed by or that went horribly wrong.
+ ### Frontend
+ - React
+ - React Router
+ - Axios
+ - CSS
 
-### Required Features
-* **Global Wall:** A shared space where all users see the same snippets in real-time or upon page refresh.
-* **Community Interaction:** Users can click on a specific snippet to view/leave remarks or comments.
-* **Anonymity & Ownership:** * No formal account system is required (keep it anonymous).
-    * **Logic:** Only the person who posted a specific comment should be able to delete it.
-* **Frontend UI:** * A "single large screen" layout where code snippets appear as distinct, interactable components (like cards or sticky notes).
+ ### Backend
+ - Express.js
+ - Node.js
+ - MongoDB
+ - JWT
+ - bcrypt
+ - dotenv
+ - cors
+ - Mongoose
+ 
+## Why these dependencies were used
 
-### Brownie Points
-* **Profile History:** A local profile screen where a user can view a history of all snippets and comments they have posted from their browser.
+### Frontend
+- React Router - used for frontend navigation between pages, it enables navigation without full page reload and helps create separate routes for Login, Signup, Game, Profile, and Leaderboard
+- Axios - Used for communication between frontend and backend APIs, it simplifies HTTP requests, has easy error handling, has a cleaner syntax compared to fetch(), supports sending authentication headers
 
----
+### Backend
+- Express.js - used to build the backend server and API routes
+- MongoDB - used as the application database
+- Mongoose - used for MongoDB object modeling - makes database interaction easier and provides schema validations
+- bcrypt - used for password hashing - as it improves security, even if database gets compromised actual passwords remain protected
+- JSON web token - used for authentication - avoids storing sessions on server
+- dotenv - used for environment variable management - it keeps sensitive information outside source code
+- cors - used to allow frontend-backend communication as they work on different ports
 
-## Tech Stack Requirements
-* **Frontend:** React.js
-* **Backend:** Express.js
-* **Database:** Your choice (MongoDB, PostgreSQL, or even a local JSON file for persistence).
+## API Endpoints
 
-## Submission Guidelines
-1.  Initialize a Git repository.
-2.  Ensure your code is well-commented and the folder structure is clean (e.g., `/client` and `/server`).
-3.  Include a brief `README` on how to install dependencies and run the project locally.
-4. Make a pull request to this repository.
+### Auth
+- `POST /auth/signup`
+- `POST /auth/login`
+- `GET /auth/profile`
+
+### Puzzle
+- `GET /puzzle/random`
+- `POST /puzzle/answer`
+- `GET /puzzle/hint/:id`
+- `GET /puzzle/leaderboard`
+
+## Local Setup Instructions
+1. clone the repo
+2. install backend dependencies
+   navigate to server folder and do npm install as it installs express, mongoose, bcrypt, jsonwebtoken, dotenv and cors
+3. Create a '.env' file inside the server folder:
+   '''env 
+   MONGO_URI=
+   JWT_SECRET=
+   PORT=5000
+   '''
+4. Run backend server
+5. Open a new terminal and install frontend dependencies in client folder
+6. npm install installs react, react router and axios
+7. run npm run dev
+8. seed puzzle database by
+   '''bash
+   cd server
+   node seed.js
+   '''
+   this inserts puzzle dataset into the database
+
+## Project Structure
+
+```bash
+express-react-assignment-b29/
+│
+├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── index.css
+│
+├── server/
+│   ├── config/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── seed.js
+│   └── server.js
+```
+
+
+##Screenshots
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-42" src="https://github.com/user-attachments/assets/bf3c70ca-0a4b-4cb7-a3ba-8e3ee1804725" />
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-35" src="https://github.com/user-attachments/assets/ca9b0654-4864-43f4-8f9f-cda4d16b0616" />
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-28" src="https://github.com/user-attachments/assets/b6d0206e-dd4d-41e3-a865-3c073ce4175a" />
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-19" src="https://github.com/user-attachments/assets/bd010a9f-8f3d-49c5-80ab-eee4eba163da" />
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-09" src="https://github.com/user-attachments/assets/ca351d9e-e683-4615-8660-2edc03379ff6" />

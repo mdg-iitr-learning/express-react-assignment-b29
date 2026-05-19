@@ -1,0 +1,177 @@
+.page-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.card {
+    background-color: rgba(255, 255, 255, 0.616);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 600px;
+}
+
+.card h1 {
+    margin-bottom: 20px;
+    color: rgb(44, 22, 22);
+    text-align: center;
+}
+
+.card form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    border: 1px solid #0f0b0b;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+button {
+    background-color: rgb(44, 9, 2);
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: rgb(44, 9, 2);
+}
+
+.game-info {
+    background: linear-gradient(135deg, #b42f0d, #da470ef5);
+    margin: 24px 0;
+    padding: 24px;
+    background-color: rgba(255, 255, 255, 0.616);
+    border-radius: 16px;
+    box-shadow: 0 2px 4px rgba(247, 75, 7, 0.1);
+    font-size: 20px;
+    font-weight: 800;
+    color: rgb(15, 9, 9);
+    text-align: center;
+    font-style: italic;
+}
+
+.primary-btn{
+    background: #2563eb
+}
+
+.primary-btn:hover {
+    background: #1d4ed8;
+}
+
+.hint-btn {
+    background: #10b981;
+}
+
+.hint-btn:hover {
+    background: #059669;
+}
+
+.next-btn {
+    background: #ee680f;
+}
+
+.next-btn:hover {
+    background: #d97706;
+}
+
+.filter-row {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.button-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap:wrap;
+    margin-top: 16px;
+}
+
+.info-text {
+    font-size: 20px;
+    color: rgb(15, 9, 9);
+    margin-top: 8px;
+    text-align: center;
+    font-weight: 600;
+
+}
+
+.leaderboard-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.leaderboard-table th{
+    background-color: #c22929;
+    padding: 14px;
+    border: 3px solid #00040a;
+    color: rgb(15, 9, 9);
+    font-size: 16px;
+    text-align: left;
+
+}
+
+.leaderboard-table td {
+    padding: 14px;
+    border: 3px solid #000000;
+    color: rgb(15, 9, 9);
+    font-size: 16px;
+}
+
+.leaderboard-table tr:hover {
+    background-color: #e27c7c;
+}
+
+.rank {
+    font-weight: bold;
+    color: #3a1607;
+    display: inline-block;
+    padding: 6px 10px;
+}
+
+.username {
+    font-weight: 800;
+    font-style: italic;
+    color: #d4002e;
+}
+
+.score {
+    font-weight: 1000;
+    color: #3a1607;
+}
+
+.profile-stats {
+    justify-content: space-between;
+    display:flex;
+    gap: 20px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+.stat-card {
+    background-color: rgb(36, 9, 9);
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    flex: 1;
+    min-width: 180px;
+    text-align: center;
+    font-weight: 900;
+    color: rgb(238, 236, 236);
+    font-size: large;
+}

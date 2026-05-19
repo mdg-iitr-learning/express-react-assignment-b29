@@ -1,0 +1,50 @@
+.navigationbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: darksalmon;
+    padding: 10px 32px;
+    color: rgb(44, 22, 22);
+    height: 80px;
+    padding: 0 32px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.links a {
+    color: rgb(44, 22, 22);
+    font-size: 18px;
+    transition: color 0.3s ease;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 5px 15px;
+}
+
+.links a:hover {
+    color: white;
+}
+
+.links button {
+    background-color: transparent;
+    border: 2px solid rgb(44, 9, 2);
+    color: rgb(44, 9, 2);
+    padding: 5px 15px;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.links button:hover {
+    background-color: rgb(44, 9, 2);
+    color: white;
+}
