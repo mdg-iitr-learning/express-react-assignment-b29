@@ -49,17 +49,17 @@ Users can sign up, log in, enjoy the game and can even track their progress and 
 ## Why these dependencies were used
 
 ### Frontend
-React Router - used for frontend navigation between pages, it enables navigation without full page reload and helps create separate routes for Login, Signup, Game, Profile, and Leaderboard
-Axios - Used for communication between frontend and backend APIs, it simplifies HTTP requests, has easy error handling, has a cleaner syntax compared to fetch(), supports sending authentication headers
+- React Router - used for frontend navigation between pages, it enables navigation without full page reload and helps create separate routes for Login, Signup, Game, Profile, and Leaderboard
+- Axios - Used for communication between frontend and backend APIs, it simplifies HTTP requests, has easy error handling, has a cleaner syntax compared to fetch(), supports sending authentication headers
 
 ### Backend
-Express.js - used to build the backend server and API routes
-MongoDB - used as the application database
-Mongoose - used for MongoDB object modeling - makes database interaction easier and provides schema validations
-bcrypt - used for password hashing - as it improves security, even if database gets compromised actual passwords remain protected
-JSON web token - used for authentication - avoids storing sessions on server
-dotenv - used for environment variable management - it keeps sensitive information outside source code
-cors - used to allow frontend-backend communication as they work on different ports
+- Express.js - used to build the backend server and API routes
+- MongoDB - used as the application database
+- Mongoose - used for MongoDB object modeling - makes database interaction easier and provides schema validations
+- bcrypt - used for password hashing - as it improves security, even if database gets compromised actual passwords remain protected
+- JSON web token - used for authentication - avoids storing sessions on server
+- dotenv - used for environment variable management - it keeps sensitive information outside source code
+- cors - used to allow frontend-backend communication as they work on different ports
 
 ## API Endpoints
 
@@ -94,4 +94,10 @@ cors - used to allow frontend-backend communication as they work on different po
    node seed.js
    '''
    this inserts puzzle dataset into the database
-    
+
+##Screenshots
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-42" src="https://github.com/user-attachments/assets/bf3c70ca-0a4b-4cb7-a3ba-8e3ee1804725" />
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-35" src="https://github.com/user-attachments/assets/ca9b0654-4864-43f4-8f9f-cda4d16b0616" />
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-28" src="https://github.com/user-attachments/assets/b6d0206e-dd4d-41e3-a865-3c073ce4175a" />
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-19" src="https://github.com/user-attachments/assets/bd010a9f-8f3d-49c5-80ab-eee4eba163da" />
+<img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-09" src="https://github.com/user-attachments/assets/ca351d9e-e683-4615-8660-2edc03379ff6" />
