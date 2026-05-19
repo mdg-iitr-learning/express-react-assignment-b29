@@ -95,6 +95,30 @@ Users can sign up, log in, enjoy the game and can even track their progress and 
    '''
    this inserts puzzle dataset into the database
 
+## Project Structure
+
+```bash
+express-react-assignment-b29/
+│
+├── client/
+│   ├── src/
+│   │   ├── components/
+│   │   ├── pages/
+│   │   ├── services/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   └── index.css
+│
+├── server/
+│   ├── config/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── seed.js
+│   └── server.js
+```
+
+
 ##Screenshots
 <img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-42" src="https://github.com/user-attachments/assets/bf3c70ca-0a4b-4cb7-a3ba-8e3ee1804725" />
 <img width="1920" height="1080" alt="Screenshot from 2026-05-19 13-31-35" src="https://github.com/user-attachments/assets/ca9b0654-4864-43f4-8f9f-cda4d16b0616" />
